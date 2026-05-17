@@ -2,7 +2,7 @@
 # MKV to MP4 Converter
 
 Simple GUI tool for converting `.mkv` files to `.mp4` using FFmpeg.
-블랜더는 왜 영상 출력이 mkv파일이냐? 개불편하네! 걍 이걸로 변환하자 걍 내가쓸려고만들었었다 코딩할줄모른다 지피티가짜줫다 ㅅㄱ
+블랜더는 왜 영상 출력이 mkv파일이냐? 개불편하네걍 이걸로 변환하자 내가쓸려고만들었었다 코딩할줄모른다 지피티가짜줫다 ㅅㄱ
 
 Built with:
 - Python
