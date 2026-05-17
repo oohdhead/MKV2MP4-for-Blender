@@ -1,3 +1,4 @@
+![title](screenshots/title.png)
 # MKV to MP4 Converter
 
 Simple GUI tool for converting `.mkv` files to `.mp4` using FFmpeg.
@@ -10,7 +11,7 @@ Built with:
 
 ---
 
-## Features
+## 설명
 
 - MKV → MP4 변환
 - 재인코딩 없음 (remux)
@@ -28,21 +29,16 @@ Built with:
 
 ---
 
-## Installation
+## 설치 방법
 
-### 1. Install FFmpeg
-
-Download FFmpeg:
+### 1. FFmpeg 설치
 
 https://ffmpeg.org/download.html
 
 Make sure FFmpeg is added to PATH.
 
-### 2. Download
-
-최신 버전 다운로드:
-
-[Releases](../../releases)
+### 2. 다운받기
+[최신 버전 다운로드](../../releases)
 ---
 
 ## Tech Stack
