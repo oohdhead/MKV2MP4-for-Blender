@@ -12,11 +12,12 @@ Built with:
 
 ## Features
 
-- Simple drag-free GUI
-- Fast conversion
-- No re-encoding
-- Keeps original video/audio quality
-- One-click conversion
+- MKV → MP4 변환
+- 재인코딩 없음 (remux)
+- 원본 화질 유지
+- 빠른 속도
+- 초간단 GUI
+- Blender workflow용
 
 ---
 
@@ -29,20 +30,7 @@ Built with:
 
 ## Installation
 
-### 1. Clone repository
-
-```bash
-git clone https://github.com/YOUR_ID/mkv-to-mp4-converter.git
-cd mkv-to-mp4-converter
-```
-
-### 2. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 3. Install FFmpeg
+### 1. Install FFmpeg
 
 Download FFmpeg:
 
@@ -50,22 +38,11 @@ https://ffmpeg.org/download.html
 
 Make sure FFmpeg is added to PATH.
 
----
+### 2. Download
 
-## Run
+최신 버전 다운로드:
 
-```bash
-python main.py
-```
-
----
-
-## Build EXE
-
-```bash
-pyinstaller --onefile --windowed main.py
-```
-
+[Releases](../../releases)
 ---
 
 ## Tech Stack
