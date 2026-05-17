@@ -9,7 +9,7 @@ class MKVtoMP4Converter(QWidget):
         self.initUI()
 
     def initUI(self):
-        self.setWindowTitle('MKV to MP4 Converter')
+        self.setWindowTitle('MKV2MP4 for Blender')
         self.setGeometry(100, 100, 400, 200)
 
         self.label = QLabel('파일을 선택하세요!', self)
